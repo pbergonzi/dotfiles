@@ -1,3 +1,8 @@
+# Always start in the main tmux session 
+[terminal.shell]
+program = "/opt/homebrew/bin/tmux"       # Set this to the actual path of your tmux installation
+args = ["new", "-A", "-D", "-s", "main"]
+
 # Window settings for Retina/MacBook Pro
 [window]
 padding = { x = 5, y = 4 }
