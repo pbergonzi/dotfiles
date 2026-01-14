@@ -1,0 +1,61 @@
+# Window settings for Retina/MacBook Pro
+[window]
+padding = { x = 5, y = 4 }
+dynamic_padding = true
+# decorations = "Buttonless"
+option_as_alt = "Both"
+
+# In newer Alacritty versions, strictly use 'startup_mode' or 'decorations'
+# 'macos-titlebar' is deprecated/merged into decorations usually, 
+# but "Transparent" typically implies:
+opacity = 1.0 # Adjust if you actually want window transparency, otherwise keep 1.0
+blur = false
+
+# Font optimized for high DPI/Retina
+[font]
+size = 15.0
+
+[font.normal]
+family = "JetBrainsMono Nerd Font"
+style = "Regular"
+
+[font.bold]
+family = "JetBrainsMono Nerd Font"
+style = "Bold"
+
+[font.italic]
+family = "JetBrainsMono Nerd Font"
+style = "Italic"
+
+[font.bold_italic]
+family = "JetBrainsMono Nerd Font"
+style = "Bold Italic"
+
+# Colors Configuration
+[colors]
+draw_bold_text_with_bright_colors = true
+
+# GitHub Dark theme colors
+[colors.primary]
+background = "#0d1117"
+foreground = "#c9d1d9"
+
+[colors.normal]
+black = "#0d1117"
+red = "#f85149"
+green = "#238636"
+yellow = "#da3633"
+blue = "#0969da"
+magenta = "#bc8c4a"
+cyan = "#1f6feb"
+white = "#aeb3b9"
+
+[colors.bright]
+black = "#484f58"
+red = "#f85149"
+green = "#238636"
+yellow = "#da3633"
+blue = "#0969da"
+magenta = "#bc8c4a"
+cyan = "#1f6feb"
+white = "#f0f6fc"

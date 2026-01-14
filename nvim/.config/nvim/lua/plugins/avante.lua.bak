@@ -1,0 +1,62 @@
+-- return {
+--   "yetone/avante.nvim",
+--   event = "VeryLazy",
+--   lazy = false,
+--   version = false, -- Always pull the latest changes
+--   opts = {
+--     -- 1. Set the provider to your custom ACP adapter name
+--     provider = "gemini-cli",
+--
+--     -- 2. Define the ACP Provider
+--     acp_providers = {
+--       ["gemini-cli"] = {
+--         -- The command to start the ACP agent
+--         command = "gemini",
+--         -- Arguments to launch in ACP mode (check 'gemini --help' if this changes)
+--         args = { "--experimental-acp" },
+--         -- Environment variables tailored for the ACP process
+--         env = {
+--           -- strict requirement: prevents Node warnings from breaking the JSON-RPC pipe
+--           NODE_NO_WARNINGS = "1",
+--           HOME = vim.env.HOME,
+--         },
+--       },
+--     },
+--
+--     -- 3. Remap all commands to start with <Leader>V
+--     mappings = {
+--       ask = "<leader>Va", -- Ask AI (Sidebar)
+--       edit = "<leader>Ve", -- Edit selection
+--       refresh = "<leader>Vr", -- Refresh sidebar
+--       focus = "<leader>Vf", -- Focus sidebar
+--
+--       toggle = {
+--         default = "<leader>Vv", -- Toggle Sidebar
+--         debug = "<leader>Vd", -- Toggle Debug
+--         hint = "<leader>Vh", -- Toggle Hints
+--         suggestion = "<leader>Vs", -- Toggle Suggestions
+--         repomap = "<leader>VR", -- Toggle Repo Map
+--       },
+--
+--       -- Context management
+--       files = {
+--         add_current = "<leader>V.", -- Add current buffer to context
+--       },
+--     },
+--
+--     -- Optional: Configure behavior
+--     behaviour = {
+--       auto_suggestions = false, -- Disable ghost text if you prefer manual invocation
+--     },
+--   },
+--
+--   -- Required dependencies for Avante
+--   build = "make",
+--   dependencies = {
+--     "stevearc/dressing.nvim",
+--     "nvim-lua/plenary.nvim",
+--     "MunifTanjim/nui.nvim",
+--     "hrsh7th/nvim-cmp", -- Autocompletion for avante commands
+--     "nvim-tree/nvim-web-devicons",
+--   },
+-- }

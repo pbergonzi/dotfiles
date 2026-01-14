@@ -131,3 +131,6 @@ alias git-whoami='echo "$(git config user.name) <$(git config user.email)>"'
 # Added by Antigravity
 export PATH="/Users/pablobergonzi/.antigravity/antigravity/bin:$PATH"
 export PATH="${ASDF_DATA_DIR:-$HOME/.asdf}/shims:$PATH"
+
+# Brew update configuration
+export HOMEBREW_AUTO_UPDATE_SECS=86400
