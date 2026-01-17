@@ -9,11 +9,8 @@ padding = { x = 5, y = 4 }
 dynamic_padding = true
 # decorations = "Buttonless"
 option_as_alt = "Both"
-
-# In newer Alacritty versions, strictly use 'startup_mode' or 'decorations'
-# 'macos-titlebar' is deprecated/merged into decorations usually, 
-# but "Transparent" typically implies:
-opacity = 1.0 # Adjust if you actually want window transparency, otherwise keep 1.0
+startup_mode = "Maximized"
+opacity = 1.0              # Adjust if you actually want window transparency, otherwise keep 1.0
 blur = false
 
 # Font optimized for high DPI/Retina
