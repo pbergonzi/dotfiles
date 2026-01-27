@@ -37,27 +37,30 @@ style = "Bold Italic"
 [colors]
 draw_bold_text_with_bright_colors = true
 
+[general]
+import = ["~/.config/alacritty/themes/tokyo-night-storm.toml"]
+# import = ["~/.config/alacritty/themes/tokyo-night"]
 # GitHub Dark theme colors
-[colors.primary]
-background = "#0d1117"
-foreground = "#c9d1d9"
-
-[colors.normal]
-black = "#0d1117"
-red = "#f85149"
-green = "#238636"
-yellow = "#da3633"
-blue = "#0969da"
-magenta = "#bc8c4a"
-cyan = "#1f6feb"
-white = "#aeb3b9"
-
-[colors.bright]
-black = "#484f58"
-red = "#f85149"
-green = "#238636"
-yellow = "#da3633"
-blue = "#0969da"
-magenta = "#bc8c4a"
-cyan = "#1f6feb"
-white = "#f0f6fc"
+# [colors.primary]
+# background = "#0d1117"
+# foreground = "#c9d1d9"
+#
+# [colors.normal]
+# black = "#0d1117"
+# red = "#f85149"
+# green = "#238636"
+# yellow = "#da3633"
+# blue = "#0969da"
+# magenta = "#bc8c4a"
+# cyan = "#1f6feb"
+# white = "#aeb3b9"
+#
+# [colors.bright]
+# black = "#484f58"
+# red = "#f85149"
+# green = "#238636"
+# yellow = "#da3633"
+# blue = "#0969da"
+# magenta = "#bc8c4a"
+# cyan = "#1f6feb"
+# white = "#f0f6fc"
