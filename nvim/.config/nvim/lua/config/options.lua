@@ -4,4 +4,5 @@
 
 vim.opt.scrolloff = 15
 -- starts with inline hints disabled
-vim.opt.inlay_hints.enabled = false
+-- vim.opt.inlay_hints.enabled = false
+vim.lsp.inlay_hint.enable(false)

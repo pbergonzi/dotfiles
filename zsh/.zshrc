@@ -103,6 +103,11 @@ export LC_ALL=en_US.UTF-8
 # ------------- EDITOR -------------
 export EDITOR="nvim"
 
+# ------------- VIM Mode -------------
+bindkey -v                       # enable vi mode
+bindkey -M viins 'jj' vi-cmd-mode
+export KEYTIMEOUT=1              # make Esc/jj detection snappy
+
 # ------------- FZF -------------
 export FZF_DEFAULT_COMMAND="rg --files --hidden --follow --glob '!.git/*'"
 [ -f ~/.fzf.zsh ] && source ~/.fzf.zsh
@@ -134,3 +139,8 @@ export PATH="${ASDF_DATA_DIR:-$HOME/.asdf}/shims:$PATH"
 
 # Brew update configuration
 export HOMEBREW_AUTO_UPDATE_SECS=86400
+# The following lines have been added by Docker Desktop to enable Docker CLI completions.
+fpath=(/Users/pablobergonzi/.docker/completions $fpath)
+autoload -Uz compinit
+compinit
+# End of Docker CLI completions
