@@ -1,0 +1,5 @@
+[flavor]
+use = "tokyo-night"
+# If you are using Yazi 0.4 or above, use this syntax:
+dark = "tokyo-night"
+

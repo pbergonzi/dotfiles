@@ -129,13 +129,13 @@ alias venv="source .venv/bin/activate"
 alias y="yazi"
 alias c="clear"
 alias git-whoami='echo "$(git config user.name) <$(git config user.email)>"'
+alias l='ls -alhtr'
 # ------------- CUSTOM PATHS -------------
 . "$HOME/.local/bin/env"
 . "$HOME/.langflow/uv/env"
 
 # Added by Antigravity
 export PATH="/Users/pablobergonzi/.antigravity/antigravity/bin:$PATH"
-export PATH="${ASDF_DATA_DIR:-$HOME/.asdf}/shims:$PATH"
 
 # Brew update configuration
 export HOMEBREW_AUTO_UPDATE_SECS=86400
@@ -144,3 +144,27 @@ fpath=(/Users/pablobergonzi/.docker/completions $fpath)
 autoload -Uz compinit
 compinit
 # End of Docker CLI completions
+# export LETTA_BASE_URL=http://localhost:8283
+# export LETTA_MEMFS_LOCAL=1
+# export LETTA_MEMFS_BASE_URL=http://localhost:8283
+
+# Composio CLI
+export COMPOSIO_INSTALL_DIR="/Users/pablobergonzi/.composio"
+export PATH="$COMPOSIO_INSTALL_DIR:$PATH"
+
+# Pi
+export PATH="/Users/pablobergonzi/.asdf/installs/nodejs/22.19.0/bin:$PATH"
+# eval "$(direnv hook zsh)"
+
+# Hermes Agent — ensure ~/.local/bin is on PATH
+export PATH="$HOME/.local/bin:$PATH"
+
+# Prefer the project-pinned asdf tools over globally installed Homebrew binaries.
+export PATH="${ASDF_DATA_DIR:-$HOME/.asdf}/shims:$PATH"
+
+
+# Added by Antigravity CLI installer
+export PATH="/Users/pablobergonzi/.local/bin:$PATH"
+
+# Remove duplicate PATH entries (keeps first occurrence, so precedence is unchanged)
+typeset -U path PATH

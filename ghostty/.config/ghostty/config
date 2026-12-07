@@ -1,0 +1,20 @@
+# Theme
+theme = TokyoNight Storm
+
+# Set the font family
+font-family = "JetBrains Mono"
+
+# Set the font size in points
+font-size = 15
+
+# Enable font ligatures (check font documentation for specific features)
+font-feature = +liga
+
+# Thicken font glyphs
+font-thicken = true
+
+# Make Option behave like Meta/Alt for tmux
+macos-option-as-alt = true
+
+# Escape keybind for new line on letta-code
+keybind = shift+enter=text:\x1b\r

@@ -1,0 +1,9 @@
+onboarding = false
+
+[theme]
+name = "terminal"
+auto_switch = false
+
+[keys]
+# Changes the core prefix key (Defaults to "ctrl+b")
+prefix = "ctrl+q"

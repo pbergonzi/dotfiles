@@ -1,0 +1,3 @@
+-- Rex config, migrated from Ghostty (~/.config/ghostty/config).
+-- No Ghostty line had a Rex counterpart, so Rex's defaults apply unchanged.
+-- cmd+k stays on the session picker (Rex default), by choice.
